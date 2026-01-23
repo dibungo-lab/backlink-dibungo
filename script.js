@@ -4,12 +4,12 @@
 const portfolioData = [
     {
         id: 1,
-        title: "Toko Online Fashion Modern",
-        description: "Website e-commerce fashion dengan desain minimalis, sistem pembayaran terintegrasi, dan manajemen produk yang mudah.",
-        category: "ecommerce",
-        image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
-        websiteUrl: "#",
-        technologies: ["React", "Node.js", "MongoDB", "Stripe"]
+        title: "Tingwe 89 Bungo",
+        description: "WTingwe 89 Bungo adalah pusat penyedia tembakau linting (roll-your-own tobacco) dan perlengkapan terlengkap di Muara Bungo, Jambi.",
+        category: "business",
+        image: "/img/",
+        websiteUrl: "https://tingwe89bungo.wordpress.com/",
+        technologies: ["WordPress"]
     },
     {
         id: 2,
