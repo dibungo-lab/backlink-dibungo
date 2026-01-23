@@ -7,7 +7,7 @@ const portfolioData = [
         title: "Tingwe 89 Bungo",
         description: "WTingwe 89 Bungo adalah pusat penyedia tembakau linting (roll-your-own tobacco) dan perlengkapan terlengkap di Muara Bungo, Jambi.",
         category: "business",
-        image: "/img/",
+        image: "https://github.com/dibungo-lab/backlink-dibungo/blob/main/img/IMG_20260124_043405.jpg",
         websiteUrl: "https://tingwe89bungo.wordpress.com/",
         technologies: ["WordPress"]
     },
